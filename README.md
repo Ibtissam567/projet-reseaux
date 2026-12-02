@@ -2,7 +2,7 @@
 
 Mini-projet réalisé sous **Cisco Packet Tracer** : routage statique, routage dynamique (**RIP v2** puis **OSPF**), commutation Ethernet avec **Spanning Tree (STP)**, et services **DHCP** et **DNS**. Le tout est réuni dans un modèle simplifié d'Internet.
 
-**Auteure :** Ibtissam EDDADSI, élève ingénieure à l'ENSEM (Ingénierie des Systèmes Numériques), 2026-2027
+**Auteure :** Ibtissam EDDADSI, élève ingénieure à l'ENSEM (Ingénierie des Systèmes Numériques), 2025-2026
 
 ---
 
